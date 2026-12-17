@@ -1,1 +1,5 @@
-Welcome to the AIASA_BUILD wiki!
+# AIASA_BUILD
+
+Документов в формате markdown пока нет. Вики заполнится автоматически после первого коммита с `.md`-файлами.
+
+См. также [Files](Files).
